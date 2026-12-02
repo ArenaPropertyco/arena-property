@@ -5,6 +5,7 @@ import {
   filtrarCatalogo,
   filtroDeCatalogoVacio,
   rangoDePrecios,
+  soloPublicadas,
 } from '#shared/properties/catalogo-publico'
 import type { PropiedadPublica } from '#shared/properties/catalogo-publico'
 
@@ -91,5 +92,18 @@ describe('CA-01.2 · filtros combinables por región, precio y estado comercial'
 describe('CA-01.3 · un filtro sin coincidencias devuelve lista vacía', () => {
   it('CA-01.3 · región inexistente → lista vacía', () => {
     expect(filtrarCatalogo([publicada, bolivar], { ...filtroDeCatalogoVacio(), region: 'Antioquia' })).toEqual([])
+  })
+})
+
+describe('soloPublicadas', () => {
+  it('RF-01.5 · RF-00.1 · con la RLS de quien administra llegan inactivas y borradores: la home y el catálogo solo muestran lo publicado', () => {
+    const filas = [
+      { id: 'p1', visibility: 'published' },
+      { id: 'p2', visibility: 'inactive' },
+      { id: 'p3', visibility: 'draft' },
+      { id: 'p4', visibility: null },
+    ]
+
+    expect(soloPublicadas(filas).map(fila => fila.id)).toEqual(['p1'])
   })
 })

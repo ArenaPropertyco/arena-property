@@ -1,5 +1,6 @@
 import type { CopAmount } from '#shared/money/importe'
 import type { PropiedadPublica } from '#shared/properties/catalogo-publico'
+import { soloPublicadas } from '#shared/properties/catalogo-publico'
 import type { EstadoComercial, Visibilidad } from '#shared/properties/estados'
 import { BUCKET_DE_PROPIEDADES } from '#shared/properties/medios'
 import type { Database } from '#shared/types/database.types'
@@ -7,8 +8,10 @@ import type { Database } from '#shared/types/database.types'
 /**
  * HU-01 · RF-01.1, RF-01.2, RF-01.5 — el catálogo público.
  *
- * Se lee sin sesión: la RLS de `properties` solo entrega lo publicado (RF-01.5), así
- * que aquí no se filtra por visibilidad, se confía en la frontera. La foto principal
+ * Sin sesión, la RLS de `properties` solo entrega lo publicado (RF-01.5). Con sesión
+ * de Superadmin o de Administrador la RLS deja ver también borradores e inactivas,
+ * así que aquí se recorta a lo publicado: la home, el catálogo, sus regiones y su
+ * rango de precios muestran lo mismo a cualquiera que los mire. La foto principal
  * es la primera del orden de la galería, firmada porque el bucket es privado y la
  * política deja firmar lo publicado.
  */
@@ -37,7 +40,7 @@ export function useCatalogo() {
       : await client.storage.from(BUCKET_DE_PROPIEDADES).createSignedUrls(rutas, VIGENCIA_DE_FIRMA)
     const urlPorRuta = new Map((firmas.data ?? []).map(firma => [firma.path ?? '', firma.signedUrl ?? '']))
 
-    return (vista.data ?? [])
+    return soloPublicadas(vista.data ?? [])
       .filter(fila => fila.id && fila.slug)
       .map<PropiedadPublica>((fila) => {
         const portada = portadaPorPropiedad.get(fila.id!)
