@@ -140,3 +140,23 @@ describe('HU-63 · RF-63.8 · el tablero de cobros', () => {
     }
   })
 })
+
+describe('manual de marca · ruta reservada a quien administra', () => {
+  it('el Superadmin y el Administrador entran, también cuando acumulan otros roles', () => {
+    for (const roles of [['superadmin'], ['property_admin'], ['property_admin', 'owner'], ['superadmin', 'ambassador']] as const) {
+      expect(decidirAcceso({ ...sesionVerificada, roles: [...roles] }, { soloAdministracion: true })).toEqual({ permitido: true })
+    }
+  })
+
+  it('Propietario, Embajador y Usuario son devueltos al panel', () => {
+    for (const roles of [['owner'], ['ambassador'], ['owner', 'ambassador'], ['user']] as const) {
+      expect(decidirAcceso({ ...sesionVerificada, roles: [...roles] }, { soloAdministracion: true }))
+        .toEqual({ permitido: false, motivo: 'sin_capacidad', redirigirA: RUTAS.panel })
+    }
+  })
+
+  it('implica ruta privada: sin sesión o suspendido se deniega antes de mirar el rol', () => {
+    expect(decidirAcceso({ ...sesionVerificada, autenticado: false, roles: ['superadmin'] }, { soloAdministracion: true })).toMatchObject({ motivo: 'no_autenticado' })
+    expect(decidirAcceso({ ...sesionVerificada, estadoCuenta: 'suspended', roles: ['superadmin'] }, { soloAdministracion: true })).toMatchObject({ motivo: 'suspendido' })
+  })
+})

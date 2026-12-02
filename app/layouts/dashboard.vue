@@ -106,6 +106,11 @@ const secciones = computed<NavigationMenuItem[]>(() => [
         { label: t('nav.broadcasts'), icon: 'i-lucide-radio', to: localePath('/panel/comunicados') },
       ]
     : []),
+  // El manual de marca es material interno del equipo que administra: Superadmin y
+  // Administrador. La ruta lo exige (`soloAdministracion`); el menú solo lo ofrece a quien entra.
+  ...(roles.value.some(rol => rol === 'superadmin' || rol === 'property_admin')
+    ? [{ label: t('nav.brandManual'), icon: 'i-lucide-palette', to: localePath('/panel/manual-de-marca') }]
+    : []),
   // HU-25 · RF-25.5 · HU-32 · RF-32.3 · el reporte y el dashboard globales son solo del Superadmin.
   ...(roles.value.includes('superadmin')
     ? [

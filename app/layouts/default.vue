@@ -17,12 +17,15 @@ const { perfil, roles, sesion, cerrarSesion } = useCuenta()
 
 const inicio = computed(() => localePath('/'))
 
-/** Lo que agrupa «Modelo de negocio»: cómo funciona la copropiedad y cómo se entra. */
+/**
+ * Lo que agrupa «Modelo de negocio» en la barra: cómo funciona la copropiedad. El
+ * Programa de Referidos no se ofrece en la barra del sitio por ahora; la página
+ * `/embajadores` sigue existiendo y el pie la conserva en el mapa del sitio.
+ */
 const modelo = computed<NavigationMenuItem[]>(() => [
   { label: t('nav.model'), icon: 'i-lucide-layers', to: localePath('/modelo') },
   { label: t('nav.benefits'), icon: 'i-lucide-sparkles', to: localePath('/beneficios') },
   { label: t('nav.scheduling'), icon: 'i-lucide-calendar-range', to: localePath('/agendamiento') },
-  { label: t('nav.referralProgram'), icon: 'i-lucide-handshake', to: localePath('/embajadores') },
 ])
 
 const enCabecera = computed<NavigationMenuItem[]>(() => [
@@ -43,6 +46,7 @@ const enPie = computed<NavigationMenuItem[]>(() => [
   { label: t('nav.home'), to: localePath('/') },
   { label: t('nav.catalog'), to: localePath('/propiedades') },
   ...modelo.value.map(({ label, to }) => ({ label, to })),
+  { label: t('nav.referralProgram'), to: localePath('/embajadores') },
   { label: t('nav.about'), to: localePath('/nosotros') },
   { label: t('nav.contact'), to: localePath('/contacto') },
 ])
