@@ -236,6 +236,7 @@ Cuenta creada por invitación del Superadmin, con una o más propiedades asignad
 6. **Inventario y mantenimiento:** gestionar los ítems de inventario y registrar gastos de mantenimiento con factura opcional (HU-26, HU-27).
 7. **Comunicación:** publicar novedades a toda la propiedad o a una fracción concreta, con nivel de urgencia (HU-29).
 8. **Tablero:** ver el estado de ocupación, las fracciones vendidas, las próximas semanas, las semanas por colocar y las alertas pendientes (HU-21).
+9. **Manual de marca:** consultar el manual de marca de Arena (voz, logotipo, paleta, tipografía y aplicaciones) y descargar sus archivos en SVG y PNG. Es material interno: solo lo abren el Administrador y el Superadmin.
 
 ### Artículo 28 · Deberes y límites
 
@@ -267,6 +268,7 @@ Dueño operativo de la plataforma, con alcance global sobre todas las propiedade
 5. **Dinero:** definir los tipos de comisión del Programa de Referidos y asignarlos a cada Embajador; fijar el mínimo de retiro; aprobar, rechazar y pagar los retiros de los Embajadores; fijar por propiedad el porcentaje de comisión de gestión sobre las semanas liberadas (HU-52, HU-56, D-39).
 6. **Visión global:** ver todas las propiedades, el tablero de métricas de la plataforma y los reportes financieros consolidados, exportables (HU-10, HU-25, HU-32).
 7. **Comunicación:** enviar comunicados globales a todos, por rol o por propiedad; fijar el estado activo o inactivo de cualquier novedad (HU-31, D-46).
+8. **Manual de marca:** lo mismo que el Administrador: consultarlo y descargar sus archivos.
 
 ### Artículo 31 · Deberes y límites
 

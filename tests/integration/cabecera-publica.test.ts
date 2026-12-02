@@ -34,7 +34,7 @@ describe('cabecera pública · menú', () => {
     expect(items.map(item => item.to)).toEqual(['/', '/propiedades', undefined, '/nosotros', '/contacto'])
   })
 
-  it('el modelo de negocio despliega modelo, beneficios, agendamiento y referidos', async () => {
+  it('el modelo de negocio despliega modelo, beneficios y agendamiento, sin el programa de referidos', async () => {
     const envoltorio = await mountSuspended(LayoutPublico)
     const items = envoltorio.findComponent(PublicHeader).props('items') as NavigationMenuItem[]
     const modelo = items[2]!
@@ -43,7 +43,6 @@ describe('cabecera pública · menú', () => {
       ['Modelo de negocio', '/modelo'],
       ['Beneficios', '/beneficios'],
       ['Sistema de agendamiento', '/agendamiento'],
-      ['Programa de Referidos', '/embajadores'],
     ])
   })
 })

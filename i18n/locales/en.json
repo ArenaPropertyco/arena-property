@@ -36,7 +36,8 @@
     "aboutShort": "About us",
     "contactUs": "Contact us",
     "signUp": "Sign up",
-    "propertiesLink": "Properties"
+    "propertiesLink": "Properties",
+    "brandManual": "Brand manual"
   },
   "actions": {
     "login": "Log in",
@@ -3074,5 +3075,299 @@
   },
   "whatsappFloat": {
     "aria": "Message us on WhatsApp"
+  },
+  "brandManual": {
+    "eyebrow": "Arena Property · Brand system",
+    "hero": {
+      "titleA": "The whole coast,",
+      "titleB": "no rush at all.",
+      "lede": "A manual so that every piece we sign —from a term sheet to a WhatsApp message— sounds and looks like the same serious partnership.",
+      "scope": "Scope",
+      "scopeValue": "Brand, voice, color, typography, applications",
+      "use": "Use",
+      "useValue": "Internal · partners · authorized suppliers",
+      "version": "Version",
+      "versionValue": "1.0 — 2026",
+      "scroll": "Scroll to read"
+    },
+    "nav": {
+      "label": "Manual chapters",
+      "back": "Back to the panel",
+      "menu": "Chapters",
+      "sections": {
+        "brand": "The brand",
+        "voice": "Personality and voice",
+        "identity": "Visual identity",
+        "palette": "Color palette",
+        "typography": "Typography",
+        "applications": "Applications",
+        "governance": "Governance"
+      }
+    },
+    "brand": {
+      "kicker": "Who we are",
+      "p1": "Arena Property is the umbrella company that structures and markets the fractional purchase of luxury vacation properties on the Colombian Caribbean. Its role is that of a professional structurer and intermediary — never an investor with its own capital.",
+      "p2": "For each property, Arena identifies and analyzes the asset, qualifies and convenes a closed group of nominated partners, incorporates the SAS that buys the property and divides it into equal fractions, and coordinates the professional tourism operation. Arena comes in as one more partner, on the same terms as the others — never as an additional shareholder or hidden beneficiary.",
+      "p3": "Income is a declared, invoiced fee for structuring and managing each company — never its own rent or appreciation. That deliberate distance from the cap table sustains Arena's neutrality towards its partners and compliance with the private placement framework (Law 964/2005, Decree 2555/2010).",
+      "quote": "“All the pleasure of the holiday home, without the headache of leaving it empty ten months a year.”",
+      "audienceTitle": "Who we speak to",
+      "audience": "Professionals aged 35 to 55, earning over COP 15M a month, in Bogotá, Medellín and Cali. They have already solved their main home and look for lifestyle, not yield. Typical ticket: 80–120M per fraction.",
+      "notTitle": "What we are not",
+      "not": {
+        "fund": "We are not a fund or a vehicle with our own capital.",
+        "single": "We are not the co-ownership of a single property.",
+        "yield": "We do not promise operating returns: the return comes from use and appreciation, not rent.",
+        "fulltime": "It is not a full-time home: it is a second home with professional operation."
+      }
+    },
+    "voice": {
+      "kicker": "How we sound",
+      "lead": "Arena's voice is that of a trusted wealth advisor: warm but never casual, precise but never cold. We speak like someone talking to a peer — a successful professional who does not need to be sold anything, only shown a well-structured path.",
+      "pillars": {
+        "discreet": {
+          "title": "Discreet",
+          "tag": "Never loud"
+        },
+        "precise": {
+          "title": "Precise",
+          "tag": "Never ambiguous"
+        },
+        "warm": {
+          "title": "Warm",
+          "tag": "Never casual"
+        },
+        "honest": {
+          "title": "Honest",
+          "tag": "Even when uncomfortable"
+        }
+      },
+      "toneTitle": "Tone principles",
+      "tone": {
+        "transparency": "Transparency first: if the operating return is negative, say it plainly — never bury it in the fine print.",
+        "confidence": "Figures with a confidence label: any unconfirmed figure is marked as an estimate, never as a fact.",
+        "closeness": "One-to-one closeness: contact with potential partners is personal and direct, never mass or advertising.",
+        "sobriety": "Sobriety over effusiveness: one short, confident sentence is worth more than an extra adjective."
+      },
+      "yesNoTitle": "Do / Don't",
+      "yes": "Do",
+      "no": "Don't",
+      "pairs": {
+        "estimate": {
+          "yes": "“The asset generates expected appreciation; the tourism operation alone is not profitable.”",
+          "no": "“An investment that gives you everything, with no risk!”"
+        },
+        "certainty": {
+          "yes": "“This figure is an estimate subject to confirmation with the operator.”",
+          "no": "Presenting projections without marking the level of certainty."
+        },
+        "channel": {
+          "yes": "A personal message, by WhatsApp, within the partner's circle of trust.",
+          "no": "An open advertisement or a mass publication of the opportunity."
+        }
+      },
+      "imageAlt": "Still life with sand linen, a golden pen and a brown notebook: the brand's discretion"
+    },
+    "identity": {
+      "lead": "Nine official versions of the logotype, each in SVG (vector, editable) and PNG (ready-to-use image). Pick the one with the best contrast against the background.",
+      "monogramTitle": "The monogram",
+      "monogram": "The “A” evokes both the word Arena and the silhouette of an amphitheatre arena; the palm tree built into its inner stroke is the direct symbol of the Caribbean and the holiday lifestyle. The “Arena Property” wordmark is set in Cormorant Garamond — the same type family that runs the rest of the system — over a palette of brown (#593824) and gold (#CB9E4E).",
+      "formats": {
+        "horizontal": "Horizontal",
+        "vertical": "Vertical",
+        "icon": "Icon"
+      },
+      "tones": {
+        "color": "Color",
+        "black": "Black",
+        "white": "White"
+      },
+      "stage": {
+        "light": "On a light background",
+        "dark": "On a dark background"
+      },
+      "svg": "SVG",
+      "png": "PNG",
+      "filesTitle": "Files",
+      "files": {
+        "color": {
+          "name": "Color version",
+          "text": "Brown + gold for general use on light backgrounds — covers, presentations, site header."
+        },
+        "black": {
+          "name": "High contrast",
+          "text": "Black or white version for single-color reproduction, limited printing or backgrounds where the color version loses contrast."
+        },
+        "editable": {
+          "name": "Editable file",
+          "text": "Editable source, for the design team only, to produce new variants or formats."
+        },
+        "safety": {
+          "name": "Safety space",
+          "text": "Minimum margin equal to the height of the monogram's “A” on every side."
+        }
+      },
+      "editableTitle": "Editable source",
+      "usageTitle": "Correct use",
+      "usage": {
+        "proportions": {
+          "yes": "Keep the original proportions when scaling the logotype.",
+          "no": "Stretch, distort or crop the monogram or the palm tree."
+        },
+        "tones": {
+          "yes": "Use the color version on light backgrounds and the high-contrast one when the background requires it.",
+          "no": "Force the color version on a dark background without checking the real contrast first."
+        }
+      }
+    },
+    "palette": {
+      "lead": "It comes from Arena's own digital platform: an elegant dark background framing gold accents, with green and red reserved as functional status colors — never decorative. Tap a color to copy its hex.",
+      "copy": "Copy",
+      "copied": "Copied",
+      "footnote": "Arena Gold and Arena Brown are taken directly from the official logo files — they are the source of truth for the palette, not an approximation.",
+      "colors": {
+        "carbon": {
+          "name": "Deep charcoal"
+        },
+        "tinta": {
+          "name": "Ink"
+        },
+        "oro": {
+          "name": "Arena Gold"
+        },
+        "oroClaro": {
+          "name": "Light gold"
+        },
+        "arena": {
+          "name": "Sand (background)"
+        },
+        "verde": {
+          "name": "Green — positive"
+        },
+        "rojo": {
+          "name": "Red — attention"
+        },
+        "tintaMedia": {
+          "name": "Mid ink"
+        },
+        "cafe": {
+          "name": "Arena Brown"
+        }
+      },
+      "usageTitle": "How they are used",
+      "usage": {
+        "carbon": {
+          "name": "Charcoal and ink",
+          "text": "Main backgrounds, headings, long text blocks."
+        },
+        "gold": {
+          "name": "Arena Gold and light gold",
+          "text": "Accents, dividing lines, iconography, calls to action; never as a large background."
+        },
+        "brown": {
+          "name": "Arena Brown",
+          "text": "Second color of the logotype; text on light backgrounds, typographic detail, never replaces the main ink."
+        },
+        "green": {
+          "name": "Green",
+          "text": "Only availability, confirmation or already validated data."
+        },
+        "red": {
+          "name": "Red",
+          "text": "Only alerts and not-yet-confirmed data, consistent with our principle of honesty."
+        }
+      },
+      "imageAlt": "Charcoal stone, gold metal, sand plaster and brown wood surfaces: the palette made matter"
+    },
+    "typography": {
+      "lead": "Three families, each with its own job. All three are on Google Fonts and the first one is the same as the logotype wordmark.",
+      "specimens": {
+        "titulares": {
+          "label": "Headlines — Cormorant Garamond",
+          "sample": "Arena Property",
+          "meta": "Classic fine-stroke serif. It is the same typeface as the official logotype wordmark — which is why every headline in the system sounds like a direct extension of the brand, not an imitation. Headlines, project names, positioning phrases."
+        },
+        "texto": {
+          "label": "Text and data — DM Sans",
+          "sample": "Clear structure. Honest figures. Real partners.",
+          "meta": "Geometric and very legible. Body text, financial tables, forms and navigation — lets figures be read without ambiguity."
+        },
+        "cifras": {
+          "label": "Figures and specifications — IBM Plex Mono",
+          "sample": "COP $115,500,000 · BASE ROE 13%",
+          "meta": "Monospaced, reserved for hex codes, model figures and technical labels — so a figure is never mistaken for an opinion."
+        }
+      },
+      "rowsTitle": "Hierarchy",
+      "rows": {
+        "h1": {
+          "name": "Title H1",
+          "spec": "Cormorant Garamond, 500–600, 32–56 pt, Ink or Arena Gold."
+        },
+        "h2": {
+          "name": "Subtitle H2",
+          "spec": "DM Sans Bold, 13–15 pt, small caps, wide tracking."
+        },
+        "body": {
+          "name": "Body",
+          "spec": "DM Sans Regular, 15–16 pt, Mid Ink, line height 1.6."
+        },
+        "figure": {
+          "name": "Figure / data",
+          "spec": "IBM Plex Mono, Arena Gold for the value, Mid Ink for the unit."
+        },
+        "quote": {
+          "name": "Brand quote",
+          "spec": "Cormorant Garamond Italic, with a vertical gold line on the left margin."
+        }
+      }
+    },
+    "applications": {
+      "lead": "Four contexts where the brand lives every day — each with its own discipline, the same voice.",
+      "cards": {
+        "documents": {
+          "title": "Documents",
+          "text": "Term sheets and due diligence: charcoal cover, white body, estimates always in soft gold."
+        },
+        "landing": {
+          "title": "Landing pages",
+          "text": "Dark background, gold headlines, a single call to action per screen."
+        },
+        "decks": {
+          "title": "Presentations",
+          "text": "One idea per slide; the operating ROE finding is explained before the total return."
+        },
+        "stationery": {
+          "title": "Stationery and signature",
+          "text": "Reduced monogram next to the name — never the full wordmark, for a light visual weight."
+        }
+      },
+      "mockName": "First Last",
+      "mockLanding": "Invictvs"
+    },
+    "governance": {
+      "kicker": "Brand governance",
+      "text": "Because the private placement nature of Arena depends on personal, non-mass contact, this identity follows the same discretion as its marketing: never in open advertising, always one to one, always consistent with this voice.",
+      "brandline": "Arena Property · Brand manual · Version 1.0",
+      "imageAlt": "Dusk on a private Caribbean beach in front of a modern villa"
+    },
+    "downloads": {
+      "all": "Download everything (.zip)",
+      "allHint": "The 10 logos in SVG and PNG, the editable source, the images and the palette (18 swatches).",
+      "preparing": "Preparing {done} of {total}…",
+      "failed": "We could not prepare the download. Please try again.",
+      "done": "Download ready.",
+      "imagesTitle": "Manual images",
+      "imagesLead": "Ambient images in PNG, generated for the brand. Photographs do not exist as vectors, so they are offered as PNG only.",
+      "image": {
+        "hero": "Caribbean coast at sunset",
+        "voice": "Brand voice still life",
+        "palette": "Palette materials",
+        "pattern": "Tideline pattern",
+        "closing": "Dusk on a private beach"
+      },
+      "colorSvg": "SVG",
+      "colorPng": "PNG"
+    },
+    "footer": "© Arena Property — Internal document. Do not distribute outside the organization."
   }
 }

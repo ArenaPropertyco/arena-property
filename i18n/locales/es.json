@@ -36,7 +36,8 @@
     "aboutShort": "Nosotros",
     "contactUs": "Contáctenos",
     "signUp": "Registrarse",
-    "propertiesLink": "Propiedades"
+    "propertiesLink": "Propiedades",
+    "brandManual": "Manual de marca"
   },
   "actions": {
     "login": "Iniciar sesión",
@@ -3074,5 +3075,299 @@
   },
   "whatsappFloat": {
     "aria": "Escribir por WhatsApp"
+  },
+  "brandManual": {
+    "eyebrow": "Arena Property · Sistema de marca",
+    "hero": {
+      "titleA": "Toda la costa,",
+      "titleB": "ninguna prisa.",
+      "lede": "Un manual para que cada pieza que firmemos —de un term sheet a un mensaje de WhatsApp— suene y se vea como la misma sociedad seria.",
+      "scope": "Alcance",
+      "scopeValue": "Marca, voz, color, tipografía, aplicaciones",
+      "use": "Uso",
+      "useValue": "Interno · socios · proveedores autorizados",
+      "version": "Versión",
+      "versionValue": "1.0 — 2026",
+      "scroll": "Desliza para leer"
+    },
+    "nav": {
+      "label": "Capítulos del manual",
+      "back": "Volver al panel",
+      "menu": "Capítulos",
+      "sections": {
+        "brand": "La marca",
+        "voice": "Personalidad y voz",
+        "identity": "Identidad visual",
+        "palette": "Paleta de color",
+        "typography": "Tipografía",
+        "applications": "Aplicaciones",
+        "governance": "Gobernanza"
+      }
+    },
+    "brand": {
+      "kicker": "Quiénes somos",
+      "p1": "Arena Property es la sociedad sombrilla que estructura y comercializa la compra fraccionada de inmuebles de lujo tipo vacacional en el Caribe colombiano. Su rol es el de estructurador e intermediario profesional — nunca el de inversionista de capital propio.",
+      "p2": "Por cada inmueble, Arena identifica y analiza el activo, califica y convoca a un grupo cerrado de socios nominados, constituye la SAS que compra el inmueble y lo divide en fracciones iguales, y coordina la operación turística profesional. Arena entra como un socio más, en las mismas condiciones que los demás — nunca como accionista adicional ni beneficiario oculto.",
+      "p3": "El ingreso es una comisión declarada y facturada por estructurar y administrar cada sociedad — nunca renta ni valorización propia. Esa distancia deliberada del cap table sostiene la neutralidad de Arena frente a sus socios y el cumplimiento del marco de colocación privada (Ley 964/2005, Decreto 2555/2010).",
+      "quote": "“Todo el placer de la casa de veraneo, sin el dolor de cabeza de tenerla vacía diez meses al año.”",
+      "audienceTitle": "A quién le hablamos",
+      "audience": "Profesionales de 35 a 55 años, ingresos superiores a $15M/mes, en Bogotá, Medellín y Cali. Ya resolvieron su vivienda principal y buscan lifestyle, no rentabilidad. Ticket típico: 80–120M por fracción.",
+      "notTitle": "Lo que no somos",
+      "not": {
+        "fund": "No somos un fondo ni un vehículo de capital propio.",
+        "single": "No somos la copropiedad de un solo inmueble.",
+        "yield": "No prometemos rentabilidad operativa: el retorno viene del uso y la valorización, no del arriendo.",
+        "fulltime": "No es vivienda de tiempo completo: es segunda vivienda con operación profesional."
+      }
+    },
+    "voice": {
+      "kicker": "Cómo sonamos",
+      "lead": "La voz de Arena es la de un asesor patrimonial de confianza: cálida pero nunca informal, precisa pero nunca fría. Hablamos como quien conversa con un par — un profesional exitoso al que no hay que venderle nada, solo mostrarle un camino bien estructurado.",
+      "pillars": {
+        "discreet": {
+          "title": "Discreta",
+          "tag": "Nunca ruidosa"
+        },
+        "precise": {
+          "title": "Precisa",
+          "tag": "Nunca ambigua"
+        },
+        "warm": {
+          "title": "Cálida",
+          "tag": "Nunca informal"
+        },
+        "honest": {
+          "title": "Honesta",
+          "tag": "Aun con lo incómodo"
+        }
+      },
+      "toneTitle": "Principios de tono",
+      "tone": {
+        "transparency": "Transparencia primero: si el retorno operativo es negativo, se dice de frente — nunca se entierra en la letra pequeña.",
+        "confidence": "Cifras con etiqueta de confianza: todo dato no confirmado se marca como estimado, nunca como hecho.",
+        "closeness": "Cercanía uno a uno: el contacto con socios potenciales es personal y directo, jamás masivo ni publicitario.",
+        "sobriety": "Sobriedad sobre efusividad: una frase corta y segura vale más que un adjetivo de más."
+      },
+      "yesNoTitle": "Sí / No",
+      "yes": "Sí",
+      "no": "No",
+      "pairs": {
+        "estimate": {
+          "yes": "“El activo genera valorización esperada; la operación turística por sí sola no es rentable.”",
+          "no": "“¡Una inversión que te lo da todo, sin riesgos!”"
+        },
+        "certainty": {
+          "yes": "“Esta cifra es un estimado sujeto a confirmación con el operador.”",
+          "no": "Presentar proyecciones sin marcar el nivel de certeza."
+        },
+        "channel": {
+          "yes": "Un mensaje personal, por WhatsApp, dentro de la red de confianza del socio.",
+          "no": "Un anuncio abierto o una publicación masiva de la oportunidad."
+        }
+      },
+      "imageAlt": "Bodegón de lino arena, pluma dorada y libreta café: la discreción de la marca"
+    },
+    "identity": {
+      "lead": "Nueve versiones oficiales del logotipo, cada una en SVG (vector, editable) y PNG (imagen lista para usar). Elige la que mejor contraste tenga con el fondo.",
+      "monogramTitle": "El monograma",
+      "monogram": "La “A” evoca a la vez la palabra Arena y la silueta de una arena de anfiteatro; la palmera integrada en su trazo interior es el símbolo directo del Caribe y del lifestyle vacacional. El wordmark “Arena Property” se compone en Cormorant Garamond — la misma familia tipográfica que rige el resto del sistema — sobre una paleta de café (#593824) y dorado (#CB9E4E).",
+      "formats": {
+        "horizontal": "Horizontal",
+        "vertical": "Vertical",
+        "icon": "Icono"
+      },
+      "tones": {
+        "color": "Color",
+        "black": "Negro",
+        "white": "Blanco"
+      },
+      "stage": {
+        "light": "Sobre fondo claro",
+        "dark": "Sobre fondo oscuro"
+      },
+      "svg": "SVG",
+      "png": "PNG",
+      "filesTitle": "Archivos",
+      "files": {
+        "color": {
+          "name": "Versión color",
+          "text": "Café + dorado para uso general en fondos claros — portadas, presentaciones, encabezado del sitio."
+        },
+        "black": {
+          "name": "Alto contraste",
+          "text": "Versión en negro o blanco para reproducción en un solo color, impresión limitada o fondos donde la versión a color pierde contraste."
+        },
+        "editable": {
+          "name": "Archivo editable",
+          "text": "Fuente editable, de uso exclusivo del equipo de diseño para producir nuevas variantes o formatos."
+        },
+        "safety": {
+          "name": "Espacio de seguridad",
+          "text": "Margen mínimo igual a la altura de la “A” del monograma en todos los costados."
+        }
+      },
+      "editableTitle": "Fuente editable",
+      "usageTitle": "Uso correcto",
+      "usage": {
+        "proportions": {
+          "yes": "Mantener las proporciones originales al escalar el logotipo.",
+          "no": "Estirar, distorsionar o recortar el monograma o la palmera."
+        },
+        "tones": {
+          "yes": "Usar la versión color sobre fondos claros y la de alto contraste cuando el fondo lo exija.",
+          "no": "Forzar la versión color sobre un fondo oscuro sin antes revisar el contraste real."
+        }
+      }
+    },
+    "palette": {
+      "lead": "Nace de la propia plataforma digital de Arena: un fondo oscuro y elegante que enmarca acentos dorados de detalle, con verde y rojo reservados como colores funcionales de estado — nunca decorativos. Toca un color para copiar su hex.",
+      "copy": "Copiar",
+      "copied": "Copiado",
+      "footnote": "Oro Arena y Café Arena están tomados directamente de los archivos oficiales del logotipo — son la fuente de verdad de la paleta, no una aproximación.",
+      "colors": {
+        "carbon": {
+          "name": "Carbón profundo"
+        },
+        "tinta": {
+          "name": "Tinta"
+        },
+        "oro": {
+          "name": "Oro Arena"
+        },
+        "oroClaro": {
+          "name": "Oro claro"
+        },
+        "arena": {
+          "name": "Arena (fondo)"
+        },
+        "verde": {
+          "name": "Verde — positivo"
+        },
+        "rojo": {
+          "name": "Rojo — atención"
+        },
+        "tintaMedia": {
+          "name": "Tinta media"
+        },
+        "cafe": {
+          "name": "Café Arena"
+        }
+      },
+      "usageTitle": "Cómo se usan",
+      "usage": {
+        "carbon": {
+          "name": "Carbón y tinta",
+          "text": "Fondos principales, encabezados, bloques de texto largo."
+        },
+        "gold": {
+          "name": "Oro Arena y oro claro",
+          "text": "Acentos, líneas divisorias, iconografía, llamados a la acción; nunca como fondo extenso."
+        },
+        "brown": {
+          "name": "Café Arena",
+          "text": "Segundo color del logotipo; texto sobre fondos claros, detalle tipográfico, nunca reemplaza a la tinta principal."
+        },
+        "green": {
+          "name": "Verde",
+          "text": "Únicamente disponibilidad, confirmación o datos ya validados."
+        },
+        "red": {
+          "name": "Rojo",
+          "text": "Únicamente alertas y datos aún no confirmados, coherente con nuestro principio de honestidad."
+        }
+      },
+      "imageAlt": "Superficies de piedra carbón, metal dorado, yeso arena y madera café: la paleta hecha materia"
+    },
+    "typography": {
+      "lead": "Tres familias, cada una con un oficio. Las tres están en Google Fonts y la primera es la misma del wordmark del logotipo.",
+      "specimens": {
+        "titulares": {
+          "label": "Titulares — Cormorant Garamond",
+          "sample": "Arena Property",
+          "meta": "Serif clásica de trazos finos. Es la misma tipografía del wordmark del logotipo oficial — por eso todo titular del sistema suena a una extensión directa de la marca, no a una imitación. Titulares, nombres de proyecto, frases de posicionamiento."
+        },
+        "texto": {
+          "label": "Texto y datos — DM Sans",
+          "sample": "Estructura clara. Cifras honestas. Socios reales.",
+          "meta": "Geométrica y muy legible. Cuerpo de texto, tablas financieras, formularios y navegación — deja que las cifras se lean sin ambigüedad."
+        },
+        "cifras": {
+          "label": "Cifras y especificaciones — IBM Plex Mono",
+          "sample": "COP $115.500.000 · ROE 13% BASE",
+          "meta": "Monoespaciada, reservada para hex codes, cifras de modelo y etiquetas técnicas — para que un dato nunca se confunda con una opinión."
+        }
+      },
+      "rowsTitle": "Jerarquía",
+      "rows": {
+        "h1": {
+          "name": "Título H1",
+          "spec": "Cormorant Garamond, 500–600, 32–56 pt, color Tinta u Oro Arena."
+        },
+        "h2": {
+          "name": "Subtítulo H2",
+          "spec": "DM Sans Bold, 13–15 pt, versalitas, tracking amplio."
+        },
+        "body": {
+          "name": "Cuerpo",
+          "spec": "DM Sans Regular, 15–16 pt, color Tinta media, interlineado 1,6."
+        },
+        "figure": {
+          "name": "Cifra / dato",
+          "spec": "IBM Plex Mono, color Oro Arena para el valor, Tinta media para la unidad."
+        },
+        "quote": {
+          "name": "Cita de marca",
+          "spec": "Cormorant Garamond Italic, con línea vertical dorada al margen izquierdo."
+        }
+      }
+    },
+    "applications": {
+      "lead": "Cuatro contextos donde la marca vive todos los días — cada uno con su propia disciplina, la misma voz.",
+      "cards": {
+        "documents": {
+          "title": "Documentos",
+          "text": "Term sheets y due diligence: portada carbón, cuerpo blanco, estimados siempre en dorado suave."
+        },
+        "landing": {
+          "title": "Landing pages",
+          "text": "Fondo oscuro, titulares dorados, un único llamado a la acción por pantalla."
+        },
+        "decks": {
+          "title": "Presentaciones",
+          "text": "Una idea por lámina; el hallazgo del ROE operativo se explica antes que el retorno total."
+        },
+        "stationery": {
+          "title": "Papelería y firma",
+          "text": "Monograma reducido junto al nombre — nunca el wordmark completo, para peso visual ligero."
+        }
+      },
+      "mockName": "Nombre Apellido",
+      "mockLanding": "Invictvs"
+    },
+    "governance": {
+      "kicker": "Gobernanza de marca",
+      "text": "Porque el carácter de colocación privada de Arena depende de un contacto personal y no masivo, esta identidad se rige por la misma discreción que su comercialización: nunca en publicidad abierta, siempre uno a uno, siempre coherente con esta voz.",
+      "brandline": "Arena Property · Manual de marca · Versión 1.0",
+      "imageAlt": "Atardecer en una playa privada del Caribe frente a una villa moderna"
+    },
+    "downloads": {
+      "all": "Descargar todo (.zip)",
+      "allHint": "Los 10 logos en SVG y PNG, la fuente editable, las imágenes y la paleta (18 muestras).",
+      "preparing": "Preparando {done} de {total}…",
+      "failed": "No pudimos preparar la descarga. Inténtalo de nuevo.",
+      "done": "Descarga lista.",
+      "imagesTitle": "Imágenes del manual",
+      "imagesLead": "Imágenes de ambiente en PNG, generadas para la marca. Las fotografías no existen como vector, así que se ofrecen solo en PNG.",
+      "image": {
+        "hero": "Costa Caribe al atardecer",
+        "voice": "Bodegón de la voz de marca",
+        "palette": "Materiales de la paleta",
+        "pattern": "Patrón línea de marea",
+        "closing": "Atardecer en playa privada"
+      },
+      "colorSvg": "SVG",
+      "colorPng": "PNG"
+    },
+    "footer": "© Arena Property — Documento de uso interno. No distribuir fuera de la organización."
   }
 }

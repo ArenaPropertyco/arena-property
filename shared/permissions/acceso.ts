@@ -42,6 +42,12 @@ export interface Requisito {
    * delegan, así que tampoco se ajustan celda a celda.
    */
   soloSuperadmin?: boolean
+  /**
+   * La ruta es solo del equipo que administra: el Superadmin y el Administrador de
+   * propiedades (implica `privada`). Es material interno —el manual de marca—, no
+   * una capacidad de la matriz VSM, así que tampoco se ajusta celda a celda.
+   */
+  soloAdministracion?: boolean
   /** Contexto para capacidades condicionadas por estado (D-31). */
   contexto?: Contexto
 }
@@ -53,7 +59,7 @@ export type Decision
     | { permitido: false, motivo: Motivo, redirigirA: string }
 
 export function decidirAcceso(sesion: Sesion, requisito: Requisito, matriz: Matriz = MATRIZ): Decision {
-  const esPrivada = requisito.privada === true || requisito.capacidad !== undefined || requisito.soloSuperadmin === true
+  const esPrivada = requisito.privada === true || requisito.capacidad !== undefined || requisito.soloSuperadmin === true || requisito.soloAdministracion === true
 
   if (!esPrivada) {
     return { permitido: true }
@@ -68,6 +74,9 @@ export function decidirAcceso(sesion: Sesion, requisito: Requisito, matriz: Matr
     return { permitido: false, motivo: 'suspendido', redirigirA: RUTAS.suspendida }
   }
   if (requisito.soloSuperadmin && !sesion.roles.includes('superadmin')) {
+    return { permitido: false, motivo: 'sin_capacidad', redirigirA: RUTAS.panel }
+  }
+  if (requisito.soloAdministracion && !sesion.roles.some(rol => rol === 'superadmin' || rol === 'property_admin')) {
     return { permitido: false, motivo: 'sin_capacidad', redirigirA: RUTAS.panel }
   }
   if (requisito.capacidad && !puede(sesion.roles, requisito.capacidad, requisito.contexto, matriz)) {

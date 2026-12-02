@@ -1,0 +1,11 @@
+[
+  { "id": "carbon", "hex": "#0D0D0B", "claro": false },
+  { "id": "tinta", "hex": "#1C1C1A", "claro": false },
+  { "id": "oro", "hex": "#CB9E4E", "claro": true },
+  { "id": "oroClaro", "hex": "#E0BD76", "claro": true },
+  { "id": "arena", "hex": "#F7F2E4", "claro": true },
+  { "id": "verde", "hex": "#2D6A4F", "claro": false },
+  { "id": "rojo", "hex": "#C0392B", "claro": false },
+  { "id": "tintaMedia", "hex": "#4A4A45", "claro": false },
+  { "id": "cafe", "hex": "#593824", "claro": false }
+]
