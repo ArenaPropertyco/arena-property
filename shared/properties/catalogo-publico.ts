@@ -9,7 +9,8 @@
 import type { CopAmount } from '../money/importe'
 import { propiedadesDelCatalogo } from './catalogo'
 import type { PropiedadListada } from './catalogo'
-import type { EstadoComercial } from './estados'
+import { apareceEnCatalogo } from './estados'
+import type { EstadoComercial, Visibilidad } from './estados'
 
 /** Una propiedad del catálogo público, con la ficha resumida de RF-01.4. */
 export interface PropiedadPublica extends Omit<PropiedadListada, 'adminIds'> {
@@ -47,6 +48,16 @@ export function hayFiltroDeCatalogoActivo(filtro: FiltroDeCatalogo): boolean {
     || filtro.precioMax !== null
     || filtro.comercial !== null
     || filtro.listaDeEspera
+}
+
+/**
+ * RF-01.5 · RF-00.1 — de lo que entregó la RLS, solo lo publicado. Sin sesión la
+ * RLS ya lo garantiza; con sesión de Superadmin o de Administrador también llegan
+ * borradores e inactivas, y la home y el catálogo deben verse igual para todos.
+ * Una fila sin visibilidad conocida no se muestra.
+ */
+export function soloPublicadas<T extends { visibility?: string | null }>(filas: readonly T[]): T[] {
+  return filas.filter(fila => apareceEnCatalogo((fila.visibility ?? 'draft') as Visibilidad))
 }
 
 /** HU-47 · «Lista de espera» no es un estado: es no tener disponibles estando a la venta. */
